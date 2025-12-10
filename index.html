@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8" />
+    <title>Drag & Drop 연습</title>
+    <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+<h1>바닐라 JS Drag & Drop 연습</h1>
+
+<div class="board-wrapper">
+    <div class="column" data-column-id="todo">
+        <div class="column-header">할 일</div>
+        <div class="card" draggable="true" data-id="1">HTML 구조 만들기</div>
+        <div class="card" draggable="true" data-id="2">CSS로 스타일링</div>
+        <div class="card" draggable="true" data-id="3">JS로 드래그 이벤트</div>
+    </div>
+
+    <div class="column" data-column-id="doing">
+        <div class="column-header">진행 중</div>
+        <div class="card" draggable="true" data-id="4">Drag & Drop 연습</div>
+    </div>
+</div>
+
+<script src="script/script.js"></script>
+</body>
+</html>
